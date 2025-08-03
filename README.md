@@ -1,5 +1,5 @@
 ## 📋 Gerenciador de Tarefas com Notificações
-Projeto Java criado como parte do desafio da <strong><a href=Digital Innovation One (DIO) para aplicar os principais Padrões de Projeto (Design Patterns) na prática.
+Projeto Java criado como parte do desafio da <a href="https://web.digitalinnovation.one/">Digital Innovation One (DIO)</a> para aplicar os principais Padrões de Projeto (Design Patterns) na prática.
 
 Este projeto é um sistema simples de console que permite cadastrar tarefas com prazo e notifica o usuário caso a tarefa esteja próxima do vencimento.
 ## 🧠 Padrões de Projeto Aplicados
