@@ -28,6 +28,7 @@ java -cp out App
 - Escolha do canal de notificação: email, sms ou app<br>
 - Verificação automática do prazo com alerta se estiver próximo do venciment<br>
 ## 📁 Estrutura do Projeto
+gerenciador-de-tarefas.zip/
 src/
 
  ├─ App.java
